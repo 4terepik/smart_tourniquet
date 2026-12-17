@@ -1,0 +1,9 @@
+литература:
+«Язык программирования Си» (K&R) Брайана Кернигана и Денниса Ритчи
+
+сайты из интернета: 
+https://all-arduino.ru/programmirovanie-arduino/
+https://wiki.iarduino.ru/
+https://arduino.ru/Reference
+https://manuals.plus/asin/B0BZ4LVH4J
+https://forum.arduino.cc/t/max30201-and-lm35/8674570
